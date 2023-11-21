@@ -1,13 +1,19 @@
 All terms are definitions that are in database
 
-Location:
+location:
+  stop_id
+
+stop:
   route_id
-  a pair of coords 
+  next_stop // if has route id and no next, it is implicitly the last stop
+  prev_stop // if has route 
+  drop_time // effectively constant
+  location
 
 Request:
   route_id
-  origin: location
-  dest: location
+  origin stop
+  dest stop
   client
 
 package:
@@ -17,7 +23,15 @@ package:
 package_type:
   volume
   weight
+  value
   name    
 
+truck:
+  volume_cap
+  weight_cap
+  avg_speed
+  cpm
+
 Route:
-  
+  truck_id
+  max_time
