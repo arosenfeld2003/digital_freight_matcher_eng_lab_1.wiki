@@ -8,7 +8,8 @@ All terms are definitions that are in database
 ### stop:
 * route_id
 * request_id
-* next_stop // if has route id and no next, this is implicitly the last stop
+//these refer to previous and next stop on the route
+* next_stop // if has route id and no next, this is implicitly the last stop 
 * prev_stop // if has route id and no next, this is implicitly the fist stop
 * drop_time // effectively constant
 * location
